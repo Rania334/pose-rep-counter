@@ -39,3 +39,7 @@ The pose model (about 6 MB) downloads on the first run.
 ## Tests
 
 `python -m pytest` needs no camera or model.
+
+---
+
+More of my work: [rania334.github.io/portfolio](https://rania334.github.io/portfolio/)
